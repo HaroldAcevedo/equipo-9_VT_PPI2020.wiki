@@ -1,13 +1,3 @@
-Welcome to the equipo-9_VT_PPI2020 wiki!
-
-INTEGRANTES
-
-Harold Acevedo Moreno
-
-Esteban Jaramillo
-
-Kevin Romero
-
 DESCRIPCIÓN DE LA PROBLEMÁTICA
 
 En el barrio caicedo hay problemas de salud ya que por comer tanta comida chatarra la sangre se llena de grasas y de cochinadas por eso a veces vemos que a las personas les da obesidad o les da diabetes por no tener el control de saber comer bien y les da la gana de comer y de comer exagerado sin importar la salud que tiene esa persona, Nosotros por eso decidimos crear una app y un sitio web la cual se llama nutrí lite para cuidar la salud y para saber lo que se debe comer ya que vimos muchos casos en los que se encuentra la ciudad y no se preocupan por su misma salud.
