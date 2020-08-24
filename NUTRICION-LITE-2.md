@@ -10,5 +10,7 @@ Kevin Romero
 
 Historias de usuarios
 
-![](‪C:\Users\HP\Downloads\Captura 23.PNG)
+‪C:\Users\HP\Downloads\Captura 23.PNG
+
+
 
