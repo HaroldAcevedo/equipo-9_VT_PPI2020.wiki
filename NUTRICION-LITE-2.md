@@ -14,6 +14,6 @@ Historias de usuarios
 
 Cuadro de objetos
 
-C:\Users\HP\Downloads\Captura24.PNG
+https://github.com/HaroldAcevedo/equipo-9_VT_PPI2020/issues/12#issuecomment-678967398
 
 
