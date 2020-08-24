@@ -12,5 +12,8 @@ Historias de usuarios
 
 ‪C:\Users\HP\Downloads\Captura 23.PNG
 
+Cuadro de objetos
+
+C:\Users\HP\Downloads\Captura24.PNG
 
 
