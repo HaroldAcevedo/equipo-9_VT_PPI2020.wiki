@@ -12,6 +12,9 @@ SOLUCIÓN DE LA PROBLEMÁTICA
 Los habitantes DEL BARRIO CAICEDO no saben cómo tener una alimentación balanceada y se ha elevado el numero de personas que no le prestan atención a su salud y comen más o menos de la cantidad de alimento necesario para su correcto funcionamiento gracias a la llegada de la cuarentena IMPUESTA POR EL GOBIERNO por culpa del CO-VID 19, por esto buscamos una forma de ayudar a las personas a tener una alimentación correcta y no tengan problemas en algún momento de sus vidas gracias a sus malos hábitos.
 
 ESPINA DE PESCADO
+
+
+
 ![](https://user-images.githubusercontent.com/67934412/88853621-9bb77a00-d1b5-11ea-8fa1-11e74df3f502.png)
 
 
