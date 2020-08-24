@@ -18,3 +18,6 @@ ESPINA DE PESCADO
 ![](https://user-images.githubusercontent.com/67934412/88853621-9bb77a00-d1b5-11ea-8fa1-11e74df3f502.png)
 
 
+VISIÓN DEL PRODUCTO
+Nutrí life es una plataforma dirigida a las personas residentes en el barrio caicedo que desean obtener una buena alimentación ya sea porque sufren de alguna enfermedad relacionada con trastornos alimenticios o comienzan a preocuparse por que alimentos están ingiriendo cada día, a diferencia de otras plataformas que informan sobre como tener una buena alimentación nuestro proyecto realizara un seguimiento día a día de tu alimentación y mostrara por medio de una gráfica el avance que ha tenido durante el transcurso del tiempo que llevas en la plataforma, por eso te pedimos que nos apoyes. Somos Nutrí Life.
+
