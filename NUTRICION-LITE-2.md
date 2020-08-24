@@ -8,6 +8,6 @@
 
 ## Flujo de tareas
 
-https://github.com/HaroldAcevedo/equipo-9_VT_PPI2020/issues/13#issuecomment-678966287
+https://user-images.githubusercontent.com/66481437/91017460-e5786200-e5b3-11ea-8668-9fb190af01e9.PNG
 
 
