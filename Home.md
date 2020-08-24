@@ -1,1 +1,13 @@
-Welcome to the equipo-9_VT_PPI2020 wiki!
+# NUTRICION LITE
+
+## RESUMEN
+Su resumen
+
+## INTEGRANTES
+
+* Harold Acevedo Moreno
+
+* Esteban Jaramillo
+
+* Kevin Romero
+
