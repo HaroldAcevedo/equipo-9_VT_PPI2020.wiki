@@ -1,8 +1,11 @@
 Welcome to the equipo-9_VT_PPI2020 wiki!
 
 INTEGRANTES
+
 Harold Acevedo Moreno
+
 Esteban Jaramillo
+
 Kevin Romero
 
 DESCRIPCIÓN DE LA PROBLEMÁTICA
