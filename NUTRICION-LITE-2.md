@@ -10,7 +10,7 @@ Kevin Romero
 
 Historias de usuarios
 
-‪C:\Users\HP\Downloads\Captura 23.PNG
+‪https://github.com/HaroldAcevedo/equipo-9_VT_PPI2020/issues/8#issuecomment-678964379
 
 Cuadro de objetos
 
