@@ -10,11 +10,9 @@ ESPINA DE PESCADO
 VISIÓN DEL PRODUCTO
 
 
-![](https://user-images.githubusercontent.com/66481437/91615425-27552f80-e949-11ea-8ab6-4b5510b8f102.PNG)
+![](https://user-images.githubusercontent.com/66481437/91615819-0b9e5900-e94a-11ea-9485-87d2b404610b.PNG)
 
 IDENTIFICACION DE LOS INTERESADOS
-
-![](https://user-images.githubusercontent.com/67934412/90997913-70dbfe00-e588-11ea-97f5-173d759da289.png)
 
 ![](https://user-images.githubusercontent.com/66481437/91589640-b2213480-e91f-11ea-9e2d-d3aa3b245f3b.PNG)
 
