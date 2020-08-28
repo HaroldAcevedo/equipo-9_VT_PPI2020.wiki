@@ -10,7 +10,7 @@ ESPINA DE PESCADO
 VISIÓN DEL PRODUCTO
 NUTRICION LITE es una plataforma dirigida a las personas residentes en el Barrio Caicedo que desean obtener información sobre una buena alimentación ya sea porque sufren de alguna enfermedad relacionada con trastornos alimenticios o porque comienzan a preocuparse por los alimentos que están ingiriendo cada día, a diferencia de otras plataformas que informan sobre cómo tener una buena alimentación nuestro proyecto realizará un seguimiento día a día de la alimentación y mostrará por medio de una gráfica el avance que ha tenido durante el transcurso del tiempo que llevas en la plataforma
 
-![](https://user-images.githubusercontent.com/66481437/91588398-b5b3bc00-e91d-11ea-8cdf-784adf9f348e.PNG)
+![](https://user-images.githubusercontent.com/66481437/91593563-062f1780-e926-11ea-9bcf-9819a8c2ff69.PNG)
 
 IDENTIFICACION DE LOS INTERESADOS
 
