@@ -14,7 +14,7 @@ VISIÓN DEL PRODUCTO
 
 IDENTIFICACION DE LOS INTERESADOS
 
-![](https://user-images.githubusercontent.com/66481437/91619631-393bd000-e953-11ea-8ada-7050ecf10184.PNG)
+![](https://user-images.githubusercontent.com/66481437/91622361-722c7280-e95c-11ea-8994-2cd0e484f5c3.PNG)
 
 DESCRIPCIÓN DE LA PROBLEMÁTICA
 
