@@ -8,6 +8,8 @@ ESPINA DE PESCADO
 
 
 VISIÓN DEL PRODUCTO
+
+
 ![](https://user-images.githubusercontent.com/66481437/91588398-b5b3bc00-e91d-11ea-8cdf-784adf9f348e.PNG)
 
 IDENTIFICACION DE LOS INTERESADOS
