@@ -8,7 +8,7 @@ ESPINA DE PESCADO
 
 
 VISIÓN DEL PRODUCTO
-Nutrí lite es una plataforma dirigida a las personas residentes en el barrio caicedo que desean obtener una buena alimentación ya sea porque sufren de alguna enfermedad relacionada con trastornos alimenticios o comienzan a preocuparse por que alimentos están ingiriendo cada día, a diferencia de otras plataformas que informan sobre como tener una buena alimentación nuestro proyecto realizara un seguimiento día a día de tu alimentación y mostrara por medio de una gráfica el avance que ha tenido durante el transcurso del tiempo que llevas en la plataforma, por eso te pedimos que nos apoyes. Somos Nutrí Life.
+![](https://user-images.githubusercontent.com/66481437/91588398-b5b3bc00-e91d-11ea-8cdf-784adf9f348e.PNG)
 
 IDENTIFICACION DE LOS INTERESADOS
 
