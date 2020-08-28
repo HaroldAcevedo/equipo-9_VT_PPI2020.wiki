@@ -1,7 +1,7 @@
 # NUTRICION LITE
 
 ## RESUMEN
-Nuestro proyecto se trata de crear una app la cual va a desarrollar una forma para hacer dietas y ejercicios ya que hemos visto que la mayoria de personas no se estan alimentando correcta mente en esta cuarentena, estas personas lo que estan haciendo es comer y comer sin darse cuenta de lo que esa comida le esta causando a la salud por eso hemos decidido crear esta app la cual se llamara Nutricion Lite
+Este proyecto se trata de una app desarrollada para aquellas personas preocupadas por su salud y que desean llevar una vida más saludable y además, propone una serie de ejercicios físicos.   Hemos observado que en nuestro barrio las personas no se están alimentando correctamente, y menos aún en esta cuarentena, lo que están haciendo es comer y comer desproporcionadamente y adicionalmente son muy sedentarias, no son conscientes de las consecuencias que esto podría traer a su salud
 
 ## INTEGRANTES
 
