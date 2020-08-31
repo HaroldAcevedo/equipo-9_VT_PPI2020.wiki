@@ -11,6 +11,9 @@ VISIÓN DEL PRODUCTO
 
 
 ![](https://user-images.githubusercontent.com/66481437/91620701-52924b80-e956-11ea-8fdd-2f1e144860ab.PNG)
+Validacion De Usuarios
+
+![](https://user-images.githubusercontent.com/66481437/91731181-3f58c900-eb6c-11ea-8784-ed59fcc55e19.PNG)
 
 IDENTIFICACION DE LOS INTERESADOS
 
