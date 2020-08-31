@@ -5,6 +5,10 @@
 ## Cuadro de objetos
 ![](https://user-images.githubusercontent.com/66481437/91017744-4142eb00-e5b4-11ea-9c83-7c780e4a740d.PNG)
 
+## Validacion de Usuarios
+
+![](https://user-images.githubusercontent.com/66481437/91732845-6912ef80-eb6e-11ea-948a-1e279b9a8135.PNG)
+
 
 ## Flujo de tareas
 ![](https://user-images.githubusercontent.com/66481437/91725898-fa7d6400-eb64-11ea-975b-4ebe3b574827.JPG)
