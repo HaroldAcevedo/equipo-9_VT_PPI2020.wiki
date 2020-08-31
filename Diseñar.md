@@ -5,6 +5,11 @@
 ## CUADRO DE OBJETOS
 ![](https://user-images.githubusercontent.com/66481437/91017744-4142eb00-e5b4-11ea-9c83-7c780e4a740d.PNG)
 
+## MAPA DE HISTORIAS DE USUARIO
+
+![](https://user-images.githubusercontent.com/66481437/91737516-cc078500-eb74-11ea-9b0a-7836994b66c0.PNG)
+
+
 ## VALIDACION DE USUARIOS
 
 ![](https://user-images.githubusercontent.com/66481437/91732845-6912ef80-eb6e-11ea-948a-1e279b9a8135.PNG)
