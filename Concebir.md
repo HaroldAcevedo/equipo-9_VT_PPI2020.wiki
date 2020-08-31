@@ -17,10 +17,12 @@ IDENTIFICACION DE LOS INTERESADOS
 ![](https://user-images.githubusercontent.com/66481437/91622361-722c7280-e95c-11ea-8994-2cd0e484f5c3.PNG)
 
 DESCRIPCIÓN DE LA PROBLEMÁTICA
+Según el Informe de Calidad de Vida de Medellín del año 2018, hay cuatro factores de riesgo comportamentales modificables asociados al estilo de vida de las personas, que se han consolidado de manera más generalizada como parte de la evolución en los procesos de urbanización, la transición económica y los estilos de vida de este siglo: el tabaquismo, las dietas desequilibradas, el sedentarismo y el consumo nocivo de alcohol.
+Si hablamos del sedentarismo, por ejemplo, la población de Medellín optó por visitar centros comerciales (46%), ir a algún restaurante (34%) o no participar de actividades recreativas ni deportivas (20%), en lugar de participar en la ciclovía o practicar algún deporte.
+Teniendo en cuenta los datos anteriores y viendo como aumentan cada día más las enfermedades causadas por el sedentarismo, decidimos crear esta aplicación llamada  NUTRICION LITE, como un aporte a nuestra comunidad en el cuidado de su salud promoviendo un estilo de vida más saludable
 
-En el barrio caicedo hay problemas de salud ya que por comer tanta comida chatarra la sangre se llena de grasas y de cochinadas por eso a veces vemos que a las personas les da obesidad o les da diabetes por no tener el control de saber comer bien y les da la gana de comer y de comer exagerado sin importar la salud que tiene esa persona, Nosotros por eso decidimos crear una app y un sitio web la cual se llama nutrí lite para cuidar la salud y para saber lo que se debe comer ya que vimos muchos casos en los que se encuentra la ciudad y no se preocupan por su misma salud,esto se da ya que en las noticias se dice que el barrio caicedo se ha tenido una mala calidad de salud y de alimentación de cada persona.
 
 SOLUCIÓN DE LA PROBLEMÁTICA
 
-Los habitantes DEL BARRIO CAICEDO no saben cómo tener una alimentación balanceada y se ha elevado el numero de personas que no le prestan atención a su salud y comen más o menos de la cantidad de alimento necesario para su correcto funcionamiento gracias a la llegada de la cuarentena IMPUESTA POR EL GOBIERNO por culpa del CO-VID 19, por esto buscamos una forma de ayudar a las personas a tener una alimentación correcta y no tengan problemas en algún momento de sus vidas gracias a sus malos hábitos.
+Teniendo en cuenta los datos anteriores y viendo como aumentan cada día más las enfermedades causadas por el sedentarismo, decidimos crear esta aplicación llamada  NUTRICION LITE, como un aporte a nuestra comunidad en el cuidado de su salud promoviendo un estilo de vida más saludable
 
