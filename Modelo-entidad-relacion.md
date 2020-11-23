@@ -5,4 +5,4 @@ Modelo entidad relacion
 
 Diagrama Entidad Relacion
 
-![](https://user-images.githubusercontent.com/66481437/94459604-32d08c00-017d-11eb-9f32-f5620efea2a3.png)
+![](https://user-images.githubusercontent.com/66481437/99990037-5715a700-2d81-11eb-961c-335a2da7682e.JPG)
